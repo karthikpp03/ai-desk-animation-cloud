@@ -5,15 +5,15 @@
   "updatedAt": 1796731453983,
   "currentAnimationId": "cat-c37917344f6c",
   "deviceOnline": true,
-  "lastSeenAt": 1796731479123,
-  "mode": "animation",
+  "lastSeenAt": 1796731496527,
+  "mode": "draw_pad",
   "requestedMode": "animation",
   "modeRequestId": 1796731442665,
   "localIp": "172.20.10.2",
   "drawPad": {
-    "active": false,
+    "active": true,
     "clients": 0,
-    "eventId": 0,
-    "event": ""
+    "eventId": 1,
+    "event": "opened"
   }
 }
