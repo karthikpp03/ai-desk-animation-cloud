@@ -5,7 +5,7 @@
   "updatedAt": 1796731453983,
   "currentAnimationId": "cat-c37917344f6c",
   "deviceOnline": true,
-  "lastSeenAt": 1796731496527,
+  "lastSeenAt": 1796731501719,
   "mode": "draw_pad",
   "requestedMode": "animation",
   "modeRequestId": 1796731442665,
@@ -13,7 +13,7 @@
   "drawPad": {
     "active": true,
     "clients": 0,
-    "eventId": 1,
-    "event": "opened"
+    "eventId": 3,
+    "event": "cleared"
   }
 }
